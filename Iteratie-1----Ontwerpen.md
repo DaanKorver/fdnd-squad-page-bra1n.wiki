@@ -9,4 +9,5 @@ Op de schets hieronder is er een variatie op het eerste design met een header(de
 Hieronder is een eerdere versie van de schets met daaronder een prototype van hoe de actieve visite kaartjes eruit ziet, als je dus op een verbind punt klikt in het brein zoomed het scherm in op een visite kaartje
 ![First design by Beau](https://github.com/DaanKorver/fdnd-squad-page-bra1n/blob/main/assets/wiki/beau-first-with-visitekaartje.jpeg)
 De schets hieronder was een idee over hoe de navigatie interactief kan zijn, dus als je op een item klikt waar content voor is bijvoorbeeld "about" dan verdwenen de andere linkjes en ging het about item met de bijbehordende content omhoog in de nav en verschijnt er een backbutton.
+In de volgende fase gaan we beginnen met bouwen
 ![Navigation design by Beay](https://github.com/DaanKorver/fdnd-squad-page-bra1n/blob/main/assets/wiki/menu-interactive.jpeg)
