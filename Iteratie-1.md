@@ -1,0 +1,1 @@
+De eerste iteratie van de dev life cycle en de fases waar we doorheen zijn "gelooped"
