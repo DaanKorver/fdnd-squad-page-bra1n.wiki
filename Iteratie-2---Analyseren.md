@@ -1,1 +1,1 @@
-Tijdens het analyseren van het half gebouwde brein waren er een aantal issues waardoor het te moeilijk werd binnen de 
+Tijdens het analyseren van het half gebouwde brein waren er een aantal issues waardoor het te moeilijk werd binnen de bedachte tijd en met de aanwezige kennis.
