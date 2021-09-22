@@ -1,1 +1,2 @@
-Welcome to the fdnd-squad-page-bra1n wiki!
+Dit is de Home pagina van de wiki van de squad page bra1n. Dit project is een opdracht gemaakt in teams voor de opleiding FDND. Tijdens deze opdracht hebben we volgens een dev life cycle gewerkt. In deze cycle zijn er 5 fases: analyseren -> ontwerpen -> bouwen -> integreren -> testen -> analyseren...
+Per fase en per iteratie hebben we een aantal wiki pages aangemaakt die kun je vinden in de wiki sidebar.
